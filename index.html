@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" id="themeColorMeta" content="#f2f2f7" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('diary_theme') || 'auto';
+      var dark = t === 'dark' || (t === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var bg = dark ? '#000000' : '#f2f2f7';
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.style.backgroundColor = bg;
+      var meta = document.getElementById('themeColorMeta');
+      if (meta) meta.content = bg;
+    })();
+  </script>
+  <title>Diary — Дневник класса</title>
+  <link rel="preconnect" href="https://cvjobvwcnuiplvwmvewv.supabase.co" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="stylesheet" href="src/styles/tokens.css" />
+  <link rel="stylesheet" href="src/styles/base.css" />
+  <link rel="stylesheet" href="src/styles/components.css" />
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="src/app.js"></script>
+</body>
+
+</html>
