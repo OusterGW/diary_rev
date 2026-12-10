@@ -61,3 +61,4 @@ diary/
 ├── sql/                                 # SQL-схемы и RLS-политики Supabase
 └── supabase/functions/send-hw-push/     # Edge Function для отправки Web Push
 ```
+.
